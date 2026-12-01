@@ -1,0 +1,644 @@
+[
+ {
+  "key": "taxonomy_wcrtl00",
+  "title": "Topics",
+  "menu_order": 0,
+  "active": true,
+  "taxonomy": "wcr_topic",
+  "object_type": [
+   "wcr_training"
+  ],
+  "advanced_configuration": true,
+  "import_source": "",
+  "import_date": "",
+  "labels": {
+   "name": "Topics",
+   "singular_name": "Topic",
+   "menu_name": "Topics"
+  },
+  "description": "",
+  "capabilities": {
+   "manage_terms": "manage_categories",
+   "edit_terms": "manage_categories",
+   "delete_terms": "manage_categories",
+   "assign_terms": "edit_posts"
+  },
+  "public": true,
+  "publicly_queryable": false,
+  "hierarchical": false,
+  "show_ui": true,
+  "show_in_menu": true,
+  "show_in_nav_menus": false,
+  "show_in_rest": true,
+  "rest_base": "",
+  "rest_namespace": "wp/v2",
+  "rest_controller_class": "WP_REST_Terms_Controller",
+  "show_tagcloud": false,
+  "show_in_quick_edit": true,
+  "show_admin_column": true,
+  "rewrite": {
+   "permalink_rewrite": "taxonomy_key",
+   "with_front": "1",
+   "rewrite_hierarchical": "0"
+  },
+  "query_var": "none",
+  "query_var_name": "",
+  "default_term": {
+   "default_term_enabled": "0"
+  },
+  "sort": false,
+  "meta_box": "default"
+ },
+ {
+  "key": "taxonomy_wcrtl01",
+  "title": "Audiences",
+  "menu_order": 0,
+  "active": true,
+  "taxonomy": "wcr_audience",
+  "object_type": [
+   "wcr_training"
+  ],
+  "advanced_configuration": true,
+  "import_source": "",
+  "import_date": "",
+  "labels": {
+   "name": "Audiences",
+   "singular_name": "Audience",
+   "menu_name": "Audiences"
+  },
+  "description": "",
+  "capabilities": {
+   "manage_terms": "manage_categories",
+   "edit_terms": "manage_categories",
+   "delete_terms": "manage_categories",
+   "assign_terms": "edit_posts"
+  },
+  "public": true,
+  "publicly_queryable": false,
+  "hierarchical": false,
+  "show_ui": true,
+  "show_in_menu": true,
+  "show_in_nav_menus": false,
+  "show_in_rest": true,
+  "rest_base": "",
+  "rest_namespace": "wp/v2",
+  "rest_controller_class": "WP_REST_Terms_Controller",
+  "show_tagcloud": false,
+  "show_in_quick_edit": true,
+  "show_admin_column": true,
+  "rewrite": {
+   "permalink_rewrite": "taxonomy_key",
+   "with_front": "1",
+   "rewrite_hierarchical": "0"
+  },
+  "query_var": "none",
+  "query_var_name": "",
+  "default_term": {
+   "default_term_enabled": "0"
+  },
+  "sort": false,
+  "meta_box": "default"
+ },
+ {
+  "key": "taxonomy_wcrtl02",
+  "title": "Experience levels",
+  "menu_order": 0,
+  "active": true,
+  "taxonomy": "wcr_experience",
+  "object_type": [
+   "wcr_training"
+  ],
+  "advanced_configuration": true,
+  "import_source": "",
+  "import_date": "",
+  "labels": {
+   "name": "Experience levels",
+   "singular_name": "Experience level",
+   "menu_name": "Experience levels"
+  },
+  "description": "",
+  "capabilities": {
+   "manage_terms": "manage_categories",
+   "edit_terms": "manage_categories",
+   "delete_terms": "manage_categories",
+   "assign_terms": "edit_posts"
+  },
+  "public": true,
+  "publicly_queryable": false,
+  "hierarchical": false,
+  "show_ui": true,
+  "show_in_menu": true,
+  "show_in_nav_menus": false,
+  "show_in_rest": true,
+  "rest_base": "",
+  "rest_namespace": "wp/v2",
+  "rest_controller_class": "WP_REST_Terms_Controller",
+  "show_tagcloud": false,
+  "show_in_quick_edit": true,
+  "show_admin_column": true,
+  "rewrite": {
+   "permalink_rewrite": "taxonomy_key",
+   "with_front": "1",
+   "rewrite_hierarchical": "0"
+  },
+  "query_var": "none",
+  "query_var_name": "",
+  "default_term": {
+   "default_term_enabled": "0"
+  },
+  "sort": false,
+  "meta_box": "default"
+ },
+ {
+  "key": "taxonomy_wcrtl03",
+  "title": "Education levels",
+  "menu_order": 0,
+  "active": true,
+  "taxonomy": "wcr_education",
+  "object_type": [
+   "wcr_training"
+  ],
+  "advanced_configuration": true,
+  "import_source": "",
+  "import_date": "",
+  "labels": {
+   "name": "Education levels",
+   "singular_name": "Education level",
+   "menu_name": "Education levels"
+  },
+  "description": "",
+  "capabilities": {
+   "manage_terms": "manage_categories",
+   "edit_terms": "manage_categories",
+   "delete_terms": "manage_categories",
+   "assign_terms": "edit_posts"
+  },
+  "public": true,
+  "publicly_queryable": false,
+  "hierarchical": false,
+  "show_ui": true,
+  "show_in_menu": true,
+  "show_in_nav_menus": false,
+  "show_in_rest": true,
+  "rest_base": "",
+  "rest_namespace": "wp/v2",
+  "rest_controller_class": "WP_REST_Terms_Controller",
+  "show_tagcloud": false,
+  "show_in_quick_edit": true,
+  "show_admin_column": true,
+  "rewrite": {
+   "permalink_rewrite": "taxonomy_key",
+   "with_front": "1",
+   "rewrite_hierarchical": "0"
+  },
+  "query_var": "none",
+  "query_var_name": "",
+  "default_term": {
+   "default_term_enabled": "0"
+  },
+  "sort": false,
+  "meta_box": "default"
+ },
+ {
+  "key": "taxonomy_wcrtl04",
+  "title": "Formats",
+  "menu_order": 0,
+  "active": true,
+  "taxonomy": "wcr_format",
+  "object_type": [
+   "wcr_training"
+  ],
+  "advanced_configuration": true,
+  "import_source": "",
+  "import_date": "",
+  "labels": {
+   "name": "Formats",
+   "singular_name": "Format",
+   "menu_name": "Formats"
+  },
+  "description": "",
+  "capabilities": {
+   "manage_terms": "manage_categories",
+   "edit_terms": "manage_categories",
+   "delete_terms": "manage_categories",
+   "assign_terms": "edit_posts"
+  },
+  "public": true,
+  "publicly_queryable": false,
+  "hierarchical": false,
+  "show_ui": true,
+  "show_in_menu": true,
+  "show_in_nav_menus": false,
+  "show_in_rest": true,
+  "rest_base": "",
+  "rest_namespace": "wp/v2",
+  "rest_controller_class": "WP_REST_Terms_Controller",
+  "show_tagcloud": false,
+  "show_in_quick_edit": true,
+  "show_admin_column": true,
+  "rewrite": {
+   "permalink_rewrite": "taxonomy_key",
+   "with_front": "1",
+   "rewrite_hierarchical": "0"
+  },
+  "query_var": "none",
+  "query_var_name": "",
+  "default_term": {
+   "default_term_enabled": "0"
+  },
+  "sort": false,
+  "meta_box": "default"
+ },
+ {
+  "key": "taxonomy_wcrtl05",
+  "title": "Organization types",
+  "menu_order": 0,
+  "active": true,
+  "taxonomy": "wcr_org_type",
+  "object_type": [
+   "wcr_training"
+  ],
+  "advanced_configuration": true,
+  "import_source": "",
+  "import_date": "",
+  "labels": {
+   "name": "Organization types",
+   "singular_name": "Organization type",
+   "menu_name": "Organization types"
+  },
+  "description": "",
+  "capabilities": {
+   "manage_terms": "manage_categories",
+   "edit_terms": "manage_categories",
+   "delete_terms": "manage_categories",
+   "assign_terms": "edit_posts"
+  },
+  "public": true,
+  "publicly_queryable": false,
+  "hierarchical": false,
+  "show_ui": true,
+  "show_in_menu": true,
+  "show_in_nav_menus": false,
+  "show_in_rest": true,
+  "rest_base": "",
+  "rest_namespace": "wp/v2",
+  "rest_controller_class": "WP_REST_Terms_Controller",
+  "show_tagcloud": false,
+  "show_in_quick_edit": true,
+  "show_admin_column": true,
+  "rewrite": {
+   "permalink_rewrite": "taxonomy_key",
+   "with_front": "1",
+   "rewrite_hierarchical": "0"
+  },
+  "query_var": "none",
+  "query_var_name": "",
+  "default_term": {
+   "default_term_enabled": "0"
+  },
+  "sort": false,
+  "meta_box": "default"
+ },
+ {
+  "key": "taxonomy_wcrtl06",
+  "title": "Languages",
+  "menu_order": 0,
+  "active": true,
+  "taxonomy": "wcr_language",
+  "object_type": [
+   "wcr_training"
+  ],
+  "advanced_configuration": true,
+  "import_source": "",
+  "import_date": "",
+  "labels": {
+   "name": "Languages",
+   "singular_name": "Language",
+   "menu_name": "Languages"
+  },
+  "description": "",
+  "capabilities": {
+   "manage_terms": "manage_categories",
+   "edit_terms": "manage_categories",
+   "delete_terms": "manage_categories",
+   "assign_terms": "edit_posts"
+  },
+  "public": true,
+  "publicly_queryable": false,
+  "hierarchical": false,
+  "show_ui": true,
+  "show_in_menu": true,
+  "show_in_nav_menus": false,
+  "show_in_rest": true,
+  "rest_base": "",
+  "rest_namespace": "wp/v2",
+  "rest_controller_class": "WP_REST_Terms_Controller",
+  "show_tagcloud": false,
+  "show_in_quick_edit": true,
+  "show_admin_column": true,
+  "rewrite": {
+   "permalink_rewrite": "taxonomy_key",
+   "with_front": "1",
+   "rewrite_hierarchical": "0"
+  },
+  "query_var": "none",
+  "query_var_name": "",
+  "default_term": {
+   "default_term_enabled": "0"
+  },
+  "sort": false,
+  "meta_box": "default"
+ },
+ {
+  "key": "taxonomy_wcrtl07",
+  "title": "Access features",
+  "menu_order": 0,
+  "active": true,
+  "taxonomy": "wcr_access",
+  "object_type": [
+   "wcr_training"
+  ],
+  "advanced_configuration": true,
+  "import_source": "",
+  "import_date": "",
+  "labels": {
+   "name": "Access features",
+   "singular_name": "Access feature",
+   "menu_name": "Access features"
+  },
+  "description": "",
+  "capabilities": {
+   "manage_terms": "manage_categories",
+   "edit_terms": "manage_categories",
+   "delete_terms": "manage_categories",
+   "assign_terms": "edit_posts"
+  },
+  "public": true,
+  "publicly_queryable": false,
+  "hierarchical": false,
+  "show_ui": true,
+  "show_in_menu": true,
+  "show_in_nav_menus": false,
+  "show_in_rest": true,
+  "rest_base": "",
+  "rest_namespace": "wp/v2",
+  "rest_controller_class": "WP_REST_Terms_Controller",
+  "show_tagcloud": false,
+  "show_in_quick_edit": true,
+  "show_admin_column": true,
+  "rewrite": {
+   "permalink_rewrite": "taxonomy_key",
+   "with_front": "1",
+   "rewrite_hierarchical": "0"
+  },
+  "query_var": "none",
+  "query_var_name": "",
+  "default_term": {
+   "default_term_enabled": "0"
+  },
+  "sort": false,
+  "meta_box": "default"
+ },
+ {
+  "key": "taxonomy_wcrtl08",
+  "title": "Webinar topics",
+  "menu_order": 0,
+  "active": true,
+  "taxonomy": "wcr_web_topic",
+  "object_type": [
+   "wcr_webinar"
+  ],
+  "advanced_configuration": true,
+  "import_source": "",
+  "import_date": "",
+  "labels": {
+   "name": "Webinar topics",
+   "singular_name": "Webinar topic",
+   "menu_name": "Webinar topics"
+  },
+  "description": "",
+  "capabilities": {
+   "manage_terms": "manage_categories",
+   "edit_terms": "manage_categories",
+   "delete_terms": "manage_categories",
+   "assign_terms": "edit_posts"
+  },
+  "public": true,
+  "publicly_queryable": false,
+  "hierarchical": false,
+  "show_ui": true,
+  "show_in_menu": true,
+  "show_in_nav_menus": false,
+  "show_in_rest": true,
+  "rest_base": "",
+  "rest_namespace": "wp/v2",
+  "rest_controller_class": "WP_REST_Terms_Controller",
+  "show_tagcloud": false,
+  "show_in_quick_edit": true,
+  "show_admin_column": true,
+  "rewrite": {
+   "permalink_rewrite": "taxonomy_key",
+   "with_front": "1",
+   "rewrite_hierarchical": "0"
+  },
+  "query_var": "none",
+  "query_var_name": "",
+  "default_term": {
+   "default_term_enabled": "0"
+  },
+  "sort": false,
+  "meta_box": "default"
+ },
+ {
+  "key": "taxonomy_wcrtl09",
+  "title": "Organizer groups",
+  "menu_order": 0,
+  "active": true,
+  "taxonomy": "wcr_organizer",
+  "object_type": [
+   "wcr_webinar"
+  ],
+  "advanced_configuration": true,
+  "import_source": "",
+  "import_date": "",
+  "labels": {
+   "name": "Organizer groups",
+   "singular_name": "Organizer group",
+   "menu_name": "Organizer groups"
+  },
+  "description": "",
+  "capabilities": {
+   "manage_terms": "manage_categories",
+   "edit_terms": "manage_categories",
+   "delete_terms": "manage_categories",
+   "assign_terms": "edit_posts"
+  },
+  "public": true,
+  "publicly_queryable": false,
+  "hierarchical": false,
+  "show_ui": true,
+  "show_in_menu": true,
+  "show_in_nav_menus": false,
+  "show_in_rest": true,
+  "rest_base": "",
+  "rest_namespace": "wp/v2",
+  "rest_controller_class": "WP_REST_Terms_Controller",
+  "show_tagcloud": false,
+  "show_in_quick_edit": true,
+  "show_admin_column": true,
+  "rewrite": {
+   "permalink_rewrite": "taxonomy_key",
+   "with_front": "1",
+   "rewrite_hierarchical": "0"
+  },
+  "query_var": "none",
+  "query_var_name": "",
+  "default_term": {
+   "default_term_enabled": "0"
+  },
+  "sort": false,
+  "meta_box": "default"
+ },
+ {
+  "key": "post_type_wcrtl01",
+  "title": "Trainings",
+  "menu_order": 0,
+  "active": true,
+  "post_type": "wcr_training",
+  "advanced_configuration": true,
+  "import_source": "",
+  "import_date": "",
+  "labels": {
+   "name": "Trainings",
+   "singular_name": "Training",
+   "menu_name": "Trainings",
+   "all_items": "All Trainings",
+   "add_new_item": "Add New Training",
+   "edit_item": "Edit Training",
+   "new_item": "New Training",
+   "view_item": "View Training",
+   "search_items": "Search Trainings",
+   "not_found": "No trainings found"
+  },
+  "description": "Training landscape directory entries",
+  "public": true,
+  "hierarchical": false,
+  "exclude_from_search": true,
+  "publicly_queryable": true,
+  "show_ui": true,
+  "show_in_menu": true,
+  "admin_menu_parent": "",
+  "show_in_admin_bar": false,
+  "show_in_nav_menus": false,
+  "show_in_rest": true,
+  "rest_base": "",
+  "rest_namespace": "wp/v2",
+  "rest_controller_class": "WP_REST_Posts_Controller",
+  "menu_position": "",
+  "menu_icon": {
+   "type": "dashicons",
+   "value": "dashicons-welcome-learn-more"
+  },
+  "rename_capabilities": false,
+  "singular_capability_name": "post",
+  "plural_capability_name": "posts",
+  "supports": [
+   "title",
+   "editor",
+   "revisions"
+  ],
+  "taxonomies": [
+   "wcr_topic",
+   "wcr_audience",
+   "wcr_experience",
+   "wcr_education",
+   "wcr_format",
+   "wcr_org_type",
+   "wcr_language",
+   "wcr_access"
+  ],
+  "has_archive": false,
+  "has_archive_slug": "",
+  "rewrite": {
+   "permalink_rewrite": "custom_permalink",
+   "slug": "tl-training",
+   "feeds": "0",
+   "pages": "0",
+   "with_front": "0"
+  },
+  "query_var": "post_type_key",
+  "query_var_name": "",
+  "can_export": true,
+  "delete_with_user": false,
+  "register_meta_box_cb": "",
+  "enter_title_here": ""
+ },
+ {
+  "key": "post_type_wcrtl02",
+  "title": "Webinars",
+  "menu_order": 0,
+  "active": true,
+  "post_type": "wcr_webinar",
+  "advanced_configuration": true,
+  "import_source": "",
+  "import_date": "",
+  "labels": {
+   "name": "Webinars",
+   "singular_name": "Webinar",
+   "menu_name": "Webinars",
+   "all_items": "All Webinars",
+   "add_new_item": "Add New Webinar",
+   "edit_item": "Edit Webinar",
+   "new_item": "New Webinar",
+   "view_item": "View Webinar",
+   "search_items": "Search Webinars",
+   "not_found": "No webinars found"
+  },
+  "description": "Training landscape directory entries",
+  "public": true,
+  "hierarchical": false,
+  "exclude_from_search": true,
+  "publicly_queryable": true,
+  "show_ui": true,
+  "show_in_menu": true,
+  "admin_menu_parent": "",
+  "show_in_admin_bar": false,
+  "show_in_nav_menus": false,
+  "show_in_rest": true,
+  "rest_base": "",
+  "rest_namespace": "wp/v2",
+  "rest_controller_class": "WP_REST_Posts_Controller",
+  "menu_position": "",
+  "menu_icon": {
+   "type": "dashicons",
+   "value": "dashicons-video-alt3"
+  },
+  "rename_capabilities": false,
+  "singular_capability_name": "post",
+  "plural_capability_name": "posts",
+  "supports": [
+   "title",
+   "editor",
+   "revisions"
+  ],
+  "taxonomies": [
+   "wcr_web_topic",
+   "wcr_organizer"
+  ],
+  "has_archive": false,
+  "has_archive_slug": "",
+  "rewrite": {
+   "permalink_rewrite": "custom_permalink",
+   "slug": "tl-webinar",
+   "feeds": "0",
+   "pages": "0",
+   "with_front": "0"
+  },
+  "query_var": "post_type_key",
+  "query_var_name": "",
+  "can_export": true,
+  "delete_with_user": false,
+  "register_meta_box_cb": "",
+  "enter_title_here": ""
+ }
+]
