@@ -74,27 +74,47 @@
 <p>Search or filter all 101 trainings. Pick any mix of topics and filters, then select a training to see who it is for and what it assumes. Costs, dates and certificates change often, so check with the organization before you enroll. You can also <a href="https://washcircuitriders.org/wp-content/uploads/sites/1562/2026/11/wash-training-directory.csv">download the full directory</a> as a spreadsheet. The 13 webinar series listed here have their individual recorded sessions in the <a href="#webinar-library">webinar library</a> below.</p>
 <!-- /wp:paragraph -->
 
-<!-- wp:search-filter/search-text {"type":"search","inputType":"text","fieldId":1} /-->
+<!-- wp:shortcode -->
+[searchandfilter field="1"]
+<!-- /wp:shortcode -->
 
-<!-- wp:search-filter/choice-checkbox {"type":"choice","inputType":"checkbox","fieldId":2} /-->
+<!-- wp:shortcode -->
+[searchandfilter field="2"]
+<!-- /wp:shortcode -->
 
 <!-- wp:group {"layout":{"type":"grid","minimumColumnWidth":"15rem"}} -->
-<div class="wp-block-group"><!-- wp:search-filter/choice-select {"type":"choice","inputType":"select","fieldId":3} /-->
+<div class="wp-block-group"><!-- wp:shortcode -->
+[searchandfilter field="3"]
+<!-- /wp:shortcode -->
 
-<!-- wp:search-filter/choice-select {"type":"choice","inputType":"select","fieldId":4} /-->
+<!-- wp:shortcode -->
+[searchandfilter field="4"]
+<!-- /wp:shortcode -->
 
-<!-- wp:search-filter/choice-select {"type":"choice","inputType":"select","fieldId":5} /-->
+<!-- wp:shortcode -->
+[searchandfilter field="5"]
+<!-- /wp:shortcode -->
 
-<!-- wp:search-filter/choice-select {"type":"choice","inputType":"select","fieldId":6} /-->
+<!-- wp:shortcode -->
+[searchandfilter field="6"]
+<!-- /wp:shortcode -->
 
-<!-- wp:search-filter/choice-select {"type":"choice","inputType":"select","fieldId":7} /-->
+<!-- wp:shortcode -->
+[searchandfilter field="7"]
+<!-- /wp:shortcode -->
 
-<!-- wp:search-filter/choice-select {"type":"choice","inputType":"select","fieldId":8} /--></div>
+<!-- wp:shortcode -->
+[searchandfilter field="8"]
+<!-- /wp:shortcode --></div>
 <!-- /wp:group -->
 
-<!-- wp:search-filter/choice-checkbox {"type":"choice","inputType":"checkbox","fieldId":9} /-->
+<!-- wp:shortcode -->
+[searchandfilter field="9"]
+<!-- /wp:shortcode -->
 
-<!-- wp:search-filter/control-reset {"type":"control","controlType":"reset","fieldId":10} /-->
+<!-- wp:shortcode -->
+[searchandfilter field="10"]
+<!-- /wp:shortcode -->
 
 <!-- wp:query {"queryId":11,"query":{"perPage":15,"pages":0,"offset":0,"postType":"wcr_training","order":"asc","orderBy":"title","author":"","search":"","exclude":[],"sticky":"","inherit":false},"searchFilterQueryId":1} -->
 <div class="wp-block-query"><!-- wp:post-template -->
@@ -112,7 +132,9 @@
 <!-- /wp:query-no-results --></div>
 <!-- /wp:query -->
 
-<!-- wp:search-filter/control-load-more {"type":"control","controlType":"load_more","fieldId":11} /-->
+<!-- wp:shortcode -->
+[searchandfilter field="11"]
+<!-- /wp:shortcode -->
 
 <!-- wp:heading {"anchor": "webinar-library"} -->
 <h2 class="wp-block-heading" id="webinar-library">Webinar library</h2>
@@ -122,17 +144,27 @@
 <p>Recordings of 61 WASH webinars and launch events shared on sector mailing lists between October 2025 and October 2026. We could not find a public recording for another 19 sessions, so they are not listed. For the Circuit Riders CoP’s own sessions, see Past Webinars.</p>
 <!-- /wp:paragraph -->
 
-<!-- wp:search-filter/search-text {"type":"search","inputType":"text","fieldId":12} /-->
+<!-- wp:shortcode -->
+[searchandfilter field="12"]
+<!-- /wp:shortcode -->
 
 <!-- wp:group {"layout":{"type":"grid","minimumColumnWidth":"12rem"}} -->
-<div class="wp-block-group"><!-- wp:search-filter/choice-select {"type":"choice","inputType":"select","fieldId":13} /-->
+<div class="wp-block-group"><!-- wp:shortcode -->
+[searchandfilter field="13"]
+<!-- /wp:shortcode -->
 
-<!-- wp:search-filter/choice-select {"type":"choice","inputType":"select","fieldId":14} /-->
+<!-- wp:shortcode -->
+[searchandfilter field="14"]
+<!-- /wp:shortcode -->
 
-<!-- wp:search-filter/control-sort {"type":"control","controlType":"sort","fieldId":15} /--></div>
+<!-- wp:shortcode -->
+[searchandfilter field="15"]
+<!-- /wp:shortcode --></div>
 <!-- /wp:group -->
 
-<!-- wp:search-filter/control-reset {"type":"control","controlType":"reset","fieldId":16} /-->
+<!-- wp:shortcode -->
+[searchandfilter field="16"]
+<!-- /wp:shortcode -->
 
 <!-- wp:query {"queryId":12,"query":{"perPage":12,"pages":0,"offset":0,"postType":"wcr_webinar","order":"desc","orderBy":"date","author":"","search":"","exclude":[],"sticky":"","inherit":false},"searchFilterQueryId":2} -->
 <div class="wp-block-query"><!-- wp:post-template -->
@@ -152,7 +184,9 @@
 <!-- /wp:query-no-results --></div>
 <!-- /wp:query -->
 
-<!-- wp:search-filter/control-load-more {"type":"control","controlType":"load_more","fieldId":17} /-->
+<!-- wp:shortcode -->
+[searchandfilter field="17"]
+<!-- /wp:shortcode -->
 
 <!-- wp:heading {"anchor": "training-gaps"} -->
 <h2 class="wp-block-heading" id="training-gaps">Gaps in training</h2>
